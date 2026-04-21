@@ -287,3 +287,4 @@ void ItemSets::displayLR1(std::ostream& out) const {
         if (hasTransitions) out << "\n";
     }
 }
+
