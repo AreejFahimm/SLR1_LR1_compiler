@@ -1,0 +1,7 @@
+# Valid inputs for grammar_with_conflict.txt
+id
+* id
+id = id
+id = * id
+* id = id
+* * id

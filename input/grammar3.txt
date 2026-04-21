@@ -1,0 +1,4 @@
+# Grammar 3: Simple with single operations
+Expr -> Expr + Term | Term
+Term -> Factor
+Factor -> id

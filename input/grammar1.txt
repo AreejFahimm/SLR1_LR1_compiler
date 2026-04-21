@@ -1,0 +1,5 @@
+# Grammar 1: Simple Arithmetic Expressions (SLR and LR1 compatible)
+# Productions follow the format: NonTerminal -> production1 | production2
+Expr -> Expr + Term | Term
+Term -> Term * Factor | Factor
+Factor -> ( Expr ) | id

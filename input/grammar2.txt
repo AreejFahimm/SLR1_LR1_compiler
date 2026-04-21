@@ -1,0 +1,4 @@
+# Grammar 2: Extended expressions
+Expr -> Expr + Term | Expr - Term | Term
+Term -> Term * Factor | Term / Factor | Factor
+Factor -> ( Expr ) | id | num

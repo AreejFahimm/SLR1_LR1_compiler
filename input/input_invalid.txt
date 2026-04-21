@@ -1,0 +1,10 @@
+# Invalid input strings (should be rejected)
+id id
++ id
+id +
+( id
+id )
+* id
+id * * id
+( )
+id + * id

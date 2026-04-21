@@ -1,0 +1,12 @@
+# Valid input strings for grammar1.txt
+# Each line is one input string (tokens separated by spaces)
+id
+id + id
+id * id
+id + id * id
+id * id + id
+( id )
+( id + id )
+( id + id ) * id
+id + ( id * id )
+( id + id ) * ( id + id )
